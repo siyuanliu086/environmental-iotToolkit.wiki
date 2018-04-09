@@ -1,4 +1,3 @@
-
 版本：V1.0发布日期：2018.04.04
 
 生态物联网监测设备对接数据包检测说明
@@ -30,15 +29,15 @@ IOTCheck.bat是启动文件。
 
 5.所有错误反馈类型：
 
-RE_CODE_OK	检测成功！
-RE_MESS_EMP	请输入检测数据包！
-RE_MN_EMP	请选择设备类型！
-RE_CRC_ERR	数据错误！（CRC校验算法错误）
-RE_CRC_STRING_ERR	数据错误！（CRC段必须为16进制）
-RE_EMPTY_CHAR_ERR	数据错误！（不允许包含空格）
-RE_START_CHAR_ERR	数据错误！（包头：固定为##）
-RE_PROTOCOL212_OTHER_ERR	数据错误！（其他）
-RE_MN_ERR	设备号错误！（字母加数字构成或者数字长度超过10位）
-RE_HEADER_ERR	协议头部描述错误！(包头：固定为 ##+数据段长度+ST系统类型)(或者设备类型选择错误)
+* RE_CODE_OK	检测成功！
+* RE_MESS_EMP	请输入检测数据包！
+* RE_MN_EMP	请选择设备类型！
+* RE_CRC_ERR	数据错误！（CRC校验算法错误）
+* RE_CRC_STRING_ERR	数据错误！（CRC段必须为16进制）
+* RE_EMPTY_CHAR_ERR	数据错误！（不允许包含空格）
+* RE_START_CHAR_ERR	数据错误！（包头：固定为##）
+* RE_PROTOCOL212_OTHER_ERR	数据错误！（其他）
+* RE_MN_ERR	设备号错误！（字母加数字构成或者数字长度超过10位）
+* RE_HEADER_ERR	协议头部描述错误！(包头：固定为 ##+数据段长度+ST系统类型)(或者设备类型选择错误)
 
 
